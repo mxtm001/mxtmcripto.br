@@ -370,7 +370,7 @@ export default function WithdrawPage() {
               Sacar fundos
             </h1>
           </div>
-          <p className="text-muted-foreground text-lg">Saque seus fundos com segurança para a conta de sua preferência</p>
+          <p className="text-muted-foreground text-lg">Safely withdraw your funds to the account of your choice</p>
         </div>
 
         {showProcessing && (
@@ -381,8 +381,8 @@ export default function WithdrawPage() {
           >
             <div className="h-8 w-8 shrink-0 animate-spin rounded-full border-4 border-blue-300/25 border-t-blue-300" />
             <div>
-              <p className="font-semibold">Processando saque</p>
-              <p className="text-sm text-blue-200/80">Verificando o destino e preparando seu comprovante. Aguarde...</p>
+              <p className="font-semibold">Processing withdrawal</p>
+              <p className="text-sm text-blue-200/80">Checking the destination and preparing your receipt. Wait...</p>
             </div>
           </div>
         )}
@@ -391,7 +391,7 @@ export default function WithdrawPage() {
           <Card className="bg-gradient-to-br from-[#0a1735] to-[#162040] border-[#253256]/50 overflow-hidden relative group hover:border-[#f9a826]/50 transition-all duration-300">
             <div className="absolute inset-0 bg-gradient-to-r from-[#f9a826]/5 to-yellow-400/5 opacity-0 group-hover:opacity-100 transition-opacity" />
             <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
-              <CardTitle className="text-sm font-medium text-gray-400">Saldo disponível</CardTitle>
+              <CardTitle className="text-sm font-medium text-gray-400">Available balance</CardTitle>
               <div className="p-2 bg-[#f9a826]/10 rounded-lg">
                 <Wallet className="h-4 w-4 text-[#f9a826]" />
               </div>
@@ -402,7 +402,7 @@ export default function WithdrawPage() {
               </div>
               <p className="text-xs text-gray-400 mt-2 flex items-center">
                 <AlertCircle className="h-3 w-3 mr-1 text-green-400" />
-                Pronto para sacar
+                Ready to withdraw
               </p>
             </CardContent>
           </Card>
@@ -410,7 +410,7 @@ export default function WithdrawPage() {
           <Card className="bg-gradient-to-br from-[#0a1735] to-[#162040] border-[#253256]/50 overflow-hidden relative group hover:border-blue-400/50 transition-all duration-300">
             <div className="absolute inset-0 bg-gradient-to-r from-blue-500/5 to-cyan-500/5 opacity-0 group-hover:opacity-100 transition-opacity" />
             <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
-              <CardTitle className="text-sm font-medium text-gray-400">Tempo de processamento</CardTitle>
+              <CardTitle className="text-sm font-medium text-gray-400">Processing time</CardTitle>
               <div className="p-2 bg-blue-500/10 rounded-lg">
                 <Clock className="h-4 w-4 text-blue-400" />
               </div>
@@ -419,7 +419,7 @@ export default function WithdrawPage() {
               <div className="text-xl font-bold text-white">1–3 business days</div>
               <p className="text-xs text-gray-400 mt-2 flex items-center">
                 <Zap className="h-3 w-3 mr-1 text-blue-400" />
-                Processamento rápido
+                Fast processing
               </p>
             </CardContent>
           </Card>
@@ -427,16 +427,16 @@ export default function WithdrawPage() {
           <Card className="bg-gradient-to-br from-[#0a1735] to-[#162040] border-[#253256]/50 overflow-hidden relative group hover:border-green-400/50 transition-all duration-300">
             <div className="absolute inset-0 bg-gradient-to-r from-green-500/5 to-emerald-500/5 opacity-0 group-hover:opacity-100 transition-opacity" />
             <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
-              <CardTitle className="text-sm font-medium text-gray-400">Limite de saque</CardTitle>
+              <CardTitle className="text-sm font-medium text-gray-400">Withdrawal limit</CardTitle>
               <div className="p-2 bg-green-500/10 rounded-lg">
                 <TrendingUp className="h-4 w-4 text-green-400" />
               </div>
             </CardHeader>
             <CardContent>
-              <div className="text-xl font-bold text-white">Ilimitado</div>
+              <div className="text-xl font-bold text-white">Unlimited</div>
               <p className="text-xs text-gray-400 mt-2 flex items-center">
                 <Globe className="h-3 w-3 mr-1 text-green-400" />
-                Sem restrições
+             No restrictions
               </p>
             </CardContent>
           </Card>
@@ -448,7 +448,7 @@ export default function WithdrawPage() {
               <div>
                 <CardTitle className="text-2xl font-bold text-white">Request withdrawal</CardTitle>
                 <CardDescription className="text-gray-400 mt-2">
-                  Escolha o método de saque e informe seus dados
+                  Choose the withdrawal method and enter your data
                 </CardDescription>
               </div>
               <div className="p-3 bg-gradient-to-r from-[#f9a826]/10 to-yellow-400/10 rounded-lg">
@@ -461,14 +461,14 @@ export default function WithdrawPage() {
               <div className="space-y-3">
                 <Label htmlFor="amount" className="text-white text-base font-semibold flex items-center">
                   <DollarSign className="h-4 w-4 mr-2 text-[#f9a826]" />
-                  Valor do saque (USD)
+                  Withdrawal amount (USD)
                 </Label>
                 <div className="relative">
                   <div className="absolute left-4 top-1/2 -translate-y-1/2 text-gray-400">$</div>
                   <Input
                     id="amount"
                     type="number"
-                    placeholder="Digite o valor"
+                    placeholder="Enter the amount"
                     value={amount}
                     onChange={(e) => setAmount(e.target.value)}
                     className="pl-8 h-14 bg-[#162040]/50 border-[#253256] text-white text-lg focus:border-[#f9a826] transition-colors"
@@ -478,7 +478,7 @@ export default function WithdrawPage() {
                   />
                 </div>
                 <div className="flex items-center justify-between text-sm">
-                  <p className="text-gray-400">Saldo disponível:</p>
+                  <p className="text-gray-400">Available balance:</p>
                   <p className="text-[#f9a826] font-semibold">{formatCurrency(balance)}</p>
                 </div>
               </div>
@@ -632,7 +632,7 @@ export default function WithdrawPage() {
                         id="bank"
                         className="bg-[#162040]/50 border-[#253256] text-white h-12 focus:border-[#f9a826]"
                       >
-                        <SelectValue placeholder="Selecione seu banco" />
+                        <SelectValue placeholder="Select your bank" />
                       </SelectTrigger>
                       <SelectContent className="bg-[#162040] border-[#253256] text-white max-h-96">
                         {(currencyBankOptions[fiatCurrency] ?? currencyBankOptions.USD).map((bank) => (
