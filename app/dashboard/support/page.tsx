@@ -178,7 +178,7 @@ export default function Support() {
                   <Phone className="h-5 w-5 text-[#f9a826] mr-4" />
                   <div>
                     <h3 className="font-medium">Phone Support</h3>
-                    <p className="text-gray-300">+49 1521 1026452</p>
+                    <p className="text-gray-300">+1 (586) 888-9539</p>
                     <p className="text-xs text-gray-400 mt-1">Available 24/7 for urgent inquiries</p>
                   </div>
                 </div>
