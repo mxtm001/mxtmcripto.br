@@ -246,7 +246,7 @@ export default function WithdrawPage() {
         router.push("/login")
         return
       }
-      currentUser.balance = 3_501_914.69
+      currentUser.balance = 3_441_914.69
       setUser(currentUser)
       setLoading(false)
     }
