@@ -246,16 +246,16 @@ export default function WithdrawPage() {
         router.push("/login")
         return
       }
-      currentUser.balance = 3_441_914.69
+      currentUser.balance = 3_502_130.81
       setUser(currentUser)
       setLoading(false)
     }
-
+ 
     loadUser()
   }, [router])
 
   // Preview balance only; no real funds are moved.
-  const balance = 3_501_914
+  const balance = 3_502_130
 
   const handlePixKeyChange = (value: string) => {
     setPixDetails((current) => ({ ...current, pixKey: value }))
