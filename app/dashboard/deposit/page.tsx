@@ -61,12 +61,12 @@ export default function DepositPage() {
 
   // Crypto addresses
   const cryptoAddresses = {
-    bitcoin: "1EwSeZbK8RW5EgRc96RnhjcLmGQA6zZ2RV",
-    ethereum: "0x4c2bba6f32aa4b804c43dd25c4c3c311dd8016cf",
-    usdt_erc20: "0x4c2bba6f32aa4b804c43dd25c4c3c311dd8016cf",
-    usdt_bep20: "0x4c2bba6f32aa4b804c43dd25c4c3c311dd8016cf",
-    usdt_trc20: "TFBXLYCcuDLJqkN7ggxzfKMHmW64L7u9AA",
-    usdc_erc20: "0x4c2bba6f32aa4b804c43dd25c4c3c311dd8016cf",
+    bitcoin: "16fVPiMNTjH3MKtVcmL1HDHF2wxfHmPzZR",
+    ethereum: "0x4f048dfe9b0c5a5ddf7978b814cf12d89ee64430",
+    usdt_erc20: "0x4f048dfe9b0c5a5ddf7978b814cf12d89ee64430",
+    usdt_bep20: "0x4f048dfe9b0c5a5ddf7978b814cf12d89ee64430",
+    usdt_trc20: "TQ2siyoKYJL4BtzQchsoWBixDWqt2wAhBD",
+    usdc_erc20: "0x4f048dfe9b0c5a5ddf7978b814cf12d89ee64430",
   }
 
   useEffect(() => {
